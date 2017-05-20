@@ -34,6 +34,11 @@ The goal of `MuBoot` is to unify the boot process of all apps, regardless of the
       1. Rails applications **should** start server using `rails s -p`, overriding port 
       2. Non-rails ruby applications **should** start server using `bundle exec puma`
 4. Default development port for each app should not collide
+5. `README.md` should describe how to start application in development and override default processes count, threads count and port. 
+6. processes count, threads count and port should be named using the following schema: 
+    * `MUMUKI_<APP>_WORKERS` of type `int`
+    * `MUMUKI_<APP>_THREADS` of type `int`
+    * `MUMUKI_<APP>_PORT` of type `int`
 
 
 
